@@ -15,3 +15,7 @@
 | 7 | LibreDB Studio | [`7.libredb-studio/`](7.libredb-studio/)
 | 8 | Homehub | [`8.homehub/`](8.homehub/)
 | 9 | CloudBeaver | [`9.cloudbeaver/`](9.cloudbeaver/)
+
+---
+
+[Вернуться к разделу mynotes](../README.md)
