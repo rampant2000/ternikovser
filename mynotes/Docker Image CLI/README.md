@@ -2,7 +2,7 @@
 
 | № | Папка | Проект |
 |---:|---|---|
-| 1 | `01-apache/` | Apache — веб-сервер |
+| 1 | `01-apache` | Apache — веб-сервер |
 | 2 | `02-welcome-to-docker/` | Welcome to Docker — демонстрационное приложение |
 | 3 | `03-portainer/` | Portainer — графическое управление Docker |
 | 4 | `04-speedtest/` | Speedtest — тест скорости интернет-соединения |
