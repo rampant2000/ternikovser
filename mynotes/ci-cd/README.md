@@ -12,3 +12,7 @@ CI/CD в GitHub Actions.
 | 4 | Go | [`4.go/`](4.go/) | [4.go-app](https://github.com/rampant2000/go-app)
 | 5 | Rust CLI | [`5.rust-ci/`](5.rust-ci/) | [5.rust-app](https://github.com/rampant2000/rust-app)
 | 6 | PHP + MySQL | [`6.php-mysql/`](6.php-mysql/) | [6.php-app](https://github.com/rampant2000/php-app.git)
+
+---
+
+[Вернуться к разделу mynotes](../README.md)
