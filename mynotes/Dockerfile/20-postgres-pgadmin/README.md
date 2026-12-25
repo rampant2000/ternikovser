@@ -55,3 +55,7 @@ docker rm ИМЯ_КОНТЕЙНЕРА           # удалить останов�
 ---
 
 [← Предыдущая работа](../19-postgres-adminer/README.md) · [Содержание](../README.md) · [Следующая работа →](../21-postgres-cloudbeaver/README.md)
+
+---
+
+[Вернуться к разделу mynotes](../../README.md)
